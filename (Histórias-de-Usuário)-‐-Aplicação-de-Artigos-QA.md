@@ -125,3 +125,41 @@
 * **AC 2 (Normal - Terceiro):** Dado que estou logado como "normal", o botão "Remover" está oculto ou desabilitado no artigo de outro usuário, e eu não consigo clicar nele.
 * **AC 3 (Admin - Terceiro):** Dado que estou logado como "admin", vejo o botão "Remover" habilitado no artigo de outro usuário. Ao clicar nele e confirmar, o artigo desaparece da lista.
 * **AC 4 (Cancelamento):** Dado que clico em "Remover" (em um artigo permitido), mas clico em "Cancelar" no pop-up de confirmação, o pop-up fecha e o artigo permanece na lista.
+
+---
+
+## US 005: Cadastro (Registro) de Novo Usuário
+
+**Título:** Registrar uma nova conta na plataforma
+
+**Como um:** Novo visitante
+**Eu quero:** Acessar uma página de "Registrar", preencher meus dados (nome, email, senha) e submeter o formulário
+**Para que:** Eu possa criar uma nova conta de usuário "normal" e ter acesso à plataforma.
+
+**Regras de Negócio (RN):**
+* **RN 01:** A página de registro deve ser pública (acessível sem login).
+* **RN 02:** O email fornecido para o cadastro deve ser único no sistema.
+* **RN 03:** O registro através desta página pública deve, por padrão, criar um usuário com perfil "normal".
+* **RN 04:** Após o registro bem-sucedido, o usuário deve ser direcionado para a tela de login para poder se autenticar.
+
+**Requisitos Funcionais (RF):**
+* **RF 01:** Deve existir uma página `/register` (ou um link/botão "Registrar" na tela de login) que exiba um formulário de cadastro.
+* **RF 02:** O formulário deve conter campos de entrada para: "Nome", "Email", "Senha" e "Confirmar Senha".
+* **RF 03:** Os campos "Senha" e "Confirmar Senha" devem mascarar os caracteres digitados.
+* **RF 04:** O formulário deve ter um botão "Registrar" (ou "Criar Conta").
+* **RF 05:** Ao submeter, o sistema deve validar localmente se os campos "Senha" e "Confirmar Senha" são idênticos. Se não forem, deve exibir uma mensagem de erro (ex: "As senhas não conferem").
+* **RF 06:** Se as senhas conferirem, o sistema deve tentar realizar o cadastro (consumindo a API).
+* **RF 07:** Se a API retornar um erro de email duplicado, uma mensagem clara (ex: "Este email já está em uso") deve ser exibida na tela.
+* **RF 08:** Se o registro for bem-sucedido, o usuário deve ser redirecionado para a tela de Login (US 001) e uma mensagem de sucesso deve ser exibida (ex: "Conta criada com sucesso! Faça seu login.").
+* **RF 09:** Se um usuário já autenticado tentar acessar a URL `/register`, ele deve ser redirecionado para o dashboard (US 002).
+
+**Requisitos Não Funcionais (RNF):**
+* **RNF 01:** A página de registro deve ser responsiva (adaptar-se a dispositivos móveis).
+* **RNF 02:** O feedback de validação (erros ou sucesso) deve ocorrer em até 3 segundos após a submissão.
+
+**Critérios de Aceite (AC):**
+* **AC 1:** Dado que estou na tela de login, ao clicar em "Registrar", sou redirecionado para a tela de cadastro.
+* **AC 2:** Dado que preencho todos os dados (nome, email *novo*, senhas *idênticas*) e clico em "Registrar", sou redirecionado para a tela de Login e vejo uma mensagem de sucesso.
+* **AC 3:** Dado que tento registrar com um email que *já existe*, uma mensagem de erro "Este email já está em uso" é exibida e permaneço na tela de registro.
+* **AC 4:** Dado que tento registrar com "Senha" e "Confirmar Senha" *diferentes*, uma mensagem de erro "As senhas não conferem" é exibida e permaneço na tela de registro.
+* **AC 5:** Dado que tento registrar sem preencher um campo obrigatório (ex: "Email"), uma mensagem de validação (ex: "Campo obrigatório") é exibida.
