@@ -1,4 +1,4 @@
-# Wiki: User Stories (Histórias de Usuário) - Aplicação Web (Foco na UI)
+# User Stories (Histórias de Usuário) - Aplicação Web (Foco na UI)
 
 ## US 001: Autenticação de Usuário (Login)
 
