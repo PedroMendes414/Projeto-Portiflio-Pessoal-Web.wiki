@@ -60,3 +60,10 @@
 | 13 | Já cadastrado (usuario existe) | Válida | Admin | Usuario não cadastrado (Usuario já em uso) |
 
 *** 
+### Checklists de Teste - US 005 Registro de Novo Usuário (Normal e Admin)
+### Casos de Teste - US 006 (Visualizar Detalhes do Artigo)
+
+| ID | Ação | Resultado esperado |
+|:---|:---|:---|
+| 1 | Acessar o artigo | Retorna os detalhes do artigo |
+| 2 | Clicar em retornar | retorna a tela de listagem de artigos |
