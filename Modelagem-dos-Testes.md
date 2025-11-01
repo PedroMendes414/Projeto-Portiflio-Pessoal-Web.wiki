@@ -44,7 +44,7 @@
 ***
 
 ### Checklists de Teste - US 005 Registro de Novo Usuário (Normal e Admin)
-| ID | Input (Usuário/Email) | Input (Senha) | Input (Tipo) | Resultado Esperado |
+| ID | Input (Usuário) | Input (Senha) | Input (Tipo) | Resultado Esperado |
 |:---|:---|:---|:---|:---|
 | 1 | Válido (Novo) | Válida | Admin | Usuário cadastrado com sucesso |
 | 2 | Válido (Novo) | Válida | Normal | Usuário cadastrado com sucesso |
@@ -59,3 +59,4 @@
 | 12 | Vazio | Inválida | Normal | Usuario não cadastrado (Email obrigatório) |
 | 13 | Já cadastrado (usuario existe) | Válida | Admin | Usuario não cadastrado (Usuario já em uso) |
 
+*** 
