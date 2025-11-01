@@ -5,7 +5,7 @@
 **Título:** Acessar a plataforma com minhas credenciais
 
 **Como um:** Usuário cadastrado (normal ou admin)
-**Eu quero:** Acessar uma página de login onde posso inserir meu email e senha
+**Eu quero:** Acessar uma página de login onde posso inserir meu usuario e senha
 **Para que:** Eu possa ser autenticado e ter acesso à tela principal de gerenciamento de artigos.
 
 **Regras de Negócio (RN):**
@@ -14,11 +14,11 @@
 * **RN 03:** A sessão do usuário (autenticação) deve ser mantida enquanto ele navega pela área logada.
 
 **Requisitos Funcionais (RF):**
-* **RF 01:** Deve existir uma página `/login` (ou rota inicial) contendo um formulário com campos "Email" e "Senha".
+* **RF 01:** Deve existir uma página de login contendo um formulário com campos "Usuario" e "Senha".
 * **RF 02:** O campo "Senha" deve mascarar os caracteres digitados.
 * **RF 03:** Deve existir um botão "Entrar".
 * **RF 04:** Ao submeter o formulário (clicar em "Entrar"), o sistema deve realizar a validação das credenciais.
-* **RF 05:** Se as credenciais estiverem corretas, o usuário deve ser redirecionado para a página de listagem de artigos (dashboard).
+* **RF 05:** Se as credenciais estiverem corretas, o usuário deve ser redirecionado para a página de listagem de artigos.
 * **RF 06:** Se as credenciais estiverem incorretas, uma mensagem de erro clara (ex: "Email ou senha inválidos") deve ser exibida na própria tela de login, e o usuário não deve ser redirecionado.
 * **RF 07:** Se um usuário tentar acessar a URL do dashboard de artigos diretamente (sem estar logado), ele deve ser automaticamente redirecionado para a página de login.
 
@@ -29,8 +29,6 @@
 **Critérios de Aceite (AC):**
 * **AC 1:** Dado que estou na tela de login e insiro credenciais válidas, ao clicar "Entrar", sou redirecionado para o dashboard de artigos.
 * **AC 2:** Dado que estou na tela de login e insiro um email ou senha incorretos, uma mensagem de erro é exibida e permaneço na tela de login.
-* **AC 3:** Dado que tento acessar a URL `/dashboard` (ou similar) sem estar logado, sou redirecionado para a tela `/login`.
-
 ---
 
 ## US 002: Listagem de Artigos (Dashboard)
@@ -38,7 +36,7 @@
 **Título:** Visualizar todos os artigos cadastrados
 
 **Como um:** Usuário autenticado
-**Eu quero:** Acessar a tela principal (dashboard)
+**Eu quero:** Acessar a tela principal
 **Para que:** Eu possa ver uma lista de todos os artigos publicados na plataforma.
 
 **Regras de Negócio (RN):**
@@ -50,17 +48,16 @@
 * **RF 01:** Ao carregar a tela, uma lista de artigos deve ser exibida.
 * **RF 02:** Cada item na lista deve exibir claramente o `título` e a `descrição` do artigo.
 * **RF 03:** Cada item na lista deve ter um botão/ícone de "Remover".
-* **RF 04:** A tela deve conter um botão ou link principal com o texto "Cadastrar Novo Artigo" (ou similar).
-* **RF 05:** Se a lista de artigos estiver vazia, a interface deve exibir uma mensagem amigável no lugar da lista (ex: "Nenhum artigo cadastrado. Clique em 'Cadastrar Novo Artigo' para começar!").
+* **RF 04:** A tela deve conter um botão ou link principal com o texto "Cadastrar Novo Artigo".
+* **RF 05:** Se a lista de artigos estiver vazia, a interface deve exibir uma mensagem amigável no lugar da lista.
 
 **Requisitos Não Funcionais (RNF):**
-* **RNF 01:** Um indicador visual (ex: "spinner" ou "skeleton screen") deve ser exibido enquanto a lista de artigos está sendo carregada.
-* **RNF 02:** A lista deve ser apresentada em um formato legível (ex: cards ou tabela).
+* **RNF 01:** A lista deve ser apresentada em um formato legível (ex: cards ou tabela).
 
 **Critérios de Aceite (AC):**
-* **AC 1:** Dado que estou logado e acesso o dashboard, vejo uma lista de todos os artigos existentes, cada um com título, descrição e botão "Remover".
+* **AC 1:** Dado que estou logado e acesso o tela principal, vejo uma lista de todos os artigos existentes, cada um com título, descrição e botão "Remover".
 * **AC 2:** Dado que estou logado, mas nenhum artigo foi cadastrado, vejo a mensagem "Nenhum artigo cadastrado." (ou similar) e o botão "Cadastrar Novo Artigo".
-* **AC 3:** Dado que estou no dashboard, vejo um botão claro para iniciar o cadastro de um novo artigo.
+* **AC 3:** Dado que estou no tela inicial, vejo um botão claro para iniciar o cadastro de um novo artigo.
 
 ---
 
@@ -78,7 +75,7 @@
 
 **Requisitos Funcionais (RF):**
 * **RF 01:** Ao clicar no botão "Cadastrar Novo Artigo" (da US 002), um formulário (modal ou nova página) deve ser exibido.
-* **RF 02:** O formulário deve conter campos de entrada para `título`, `descrição` (e/ou `content`).
+* **RF 02:** O formulário deve conter campos de entrada para `título`, `descrição`.
 * **RF 03:** O formulário deve ter um botão "Salvar" (ou "Publicar") e um botão "Cancelar".
 * **RF 04:** Se o usuário tentar "Salvar" sem preencher o campo `título`, uma mensagem de erro de validação deve aparecer junto ao campo, e o formulário não deve ser submetido.
 * **RF 05:** Ao clicar em "Salvar" com os dados válidos, o formulário deve ser fechado e a lista de artigos (dashboard) deve ser atualizada automaticamente, exibindo o novo artigo.
@@ -109,20 +106,18 @@
 * **RN 03:** Uma confirmação explícita do usuário é necessária antes de executar a remoção.
 
 **Requisitos Funcionais (RF):**
-* **RF 01:** (Usuário Normal) O botão "Remover" (ícone de lixeira, etc.) só deve estar habilitado e visível nos cards de artigos que pertencem ao usuário logado.
-* **RF 02:** (Usuário Normal) O botão "Remover" deve estar desabilitado ou totalmente oculto nos cards de artigos criados por outros usuários.
-* **RF 03:** (Usuário Admin) O botão "Remover" deve estar habilitado e visível em *todos* os cards de artigos.
-* **RF 04:** Ao clicar em um botão "Remover" habilitado, um pop-up (modal de confirmação) deve aparecer (ex: "Deseja realmente excluir este artigo? Esta ação não pode ser desfeita.").
-* **RF 05:** O modal de confirmação deve ter as opções "Confirmar" (ou "Excluir") e "Cancelar".
-* **RF 06:** Se o usuário clicar em "Confirmar", o artigo deve ser removido e desaparecer da lista no dashboard.
-* **RF 07:** Se o usuário clicar em "Cancelar", o modal deve fechar e o artigo deve permanecer na lista.
+* **RF 01:** (Usuário Admin) O botão "Remover" deve estar habilitado e visível em *todos* os cards de artigos.
+* **RF 02:** Ao clicar em um botão "Remover" habilitado, um pop-up (modal de confirmação) deve aparecer (ex: "Deseja realmente excluir este artigo? Esta ação não pode ser desfeita.").
+* **RF 03:** O modal de confirmação deve ter as opções "Confirmar" (ou "Excluir") e "Cancelar".
+* **RF 04:** Se o usuário clicar em "Confirmar", o artigo deve ser removido e desaparecer da lista no dashboard.
+* **RF 05:** Se o usuário clicar em "Cancelar", o modal deve fechar e o artigo deve permanecer na lista.
 
 **Requisitos Não Funcionais (RNF):**
 * **RNF 01:** A remoção do item da lista (após confirmação) deve ser imediata, sem necessidade de recarregar a página.
 
 **Critérios de Aceite (AC):**
 * **AC 1 (Normal - Dono):** Dado que estou logado como "normal", vejo o botão "Remover" habilitado em meu próprio artigo. Ao clicar nele e confirmar, o artigo desaparece da lista.
-* **AC 2 (Normal - Terceiro):** Dado que estou logado como "normal", o botão "Remover" está oculto ou desabilitado no artigo de outro usuário, e eu não consigo clicar nele.
+* **AC 2 (Normal - Terceiro):** Dado que estou logado como "normal", e clico no o botão "Remover" do artigo de outro usuário, deve aparecer uma mensagem informando que não possuo permissão
 * **AC 3 (Admin - Terceiro):** Dado que estou logado como "admin", vejo o botão "Remover" habilitado no artigo de outro usuário. Ao clicar nele e confirmar, o artigo desaparece da lista.
 * **AC 4 (Cancelamento):** Dado que clico em "Remover" (em um artigo permitido), mas clico em "Cancelar" no pop-up de confirmação, o pop-up fecha e o artigo permanece na lista.
 
@@ -133,25 +128,21 @@
 **Título:** Registrar uma nova conta na plataforma
 
 **Como um:** Novo visitante
-**Eu quero:** Acessar uma página de "Registrar", preencher meus dados (nome, email, senha) e submeter o formulário
-**Para que:** Eu possa criar uma nova conta de usuário "normal" e ter acesso à plataforma.
+**Eu quero:** Acessar uma página de "Registrar", preencher meus dados (usuario, senha) e submeter o formulário
+**Para que:** Eu possa criar uma nova conta de usuário e ter acesso à plataforma.
 
 **Regras de Negócio (RN):**
 * **RN 01:** A página de registro deve ser pública (acessível sem login).
-* **RN 02:** O email fornecido para o cadastro deve ser único no sistema.
-* **RN 03:** O registro através desta página pública deve, por padrão, criar um usuário com perfil "normal".
-* **RN 04:** Após o registro bem-sucedido, o usuário deve ser direcionado para a tela de login para poder se autenticar.
+* **RN 02:** O usuario fornecido para o cadastro deve ser único no sistema.
+* **RN 03:** Após o registro bem-sucedido, o usuário deve ser direcionado para a tela de login para poder se autenticar.
 
 **Requisitos Funcionais (RF):**
-* **RF 01:** Deve existir uma página `/register` (ou um link/botão "Registrar" na tela de login) que exiba um formulário de cadastro.
-* **RF 02:** O formulário deve conter campos de entrada para: "Nome", "Email", "Senha" e "Confirmar Senha".
-* **RF 03:** Os campos "Senha" e "Confirmar Senha" devem mascarar os caracteres digitados.
+* **RF 01:** Deve existir um botão "Registrar" na tela de login que exiba um formulário de cadastro.
+* **RF 02:** O formulário deve conter campos de entrada para: "Usuario" e "Senha".
+* **RF 03:** O campo "Senha" deve mascarar os caracteres digitados.
 * **RF 04:** O formulário deve ter um botão "Registrar" (ou "Criar Conta").
-* **RF 05:** Ao submeter, o sistema deve validar localmente se os campos "Senha" e "Confirmar Senha" são idênticos. Se não forem, deve exibir uma mensagem de erro (ex: "As senhas não conferem").
-* **RF 06:** Se as senhas conferirem, o sistema deve tentar realizar o cadastro (consumindo a API).
-* **RF 07:** Se a API retornar um erro de email duplicado, uma mensagem clara (ex: "Este email já está em uso") deve ser exibida na tela.
-* **RF 08:** Se o registro for bem-sucedido, o usuário deve ser redirecionado para a tela de Login (US 001) e uma mensagem de sucesso deve ser exibida (ex: "Conta criada com sucesso! Faça seu login.").
-* **RF 09:** Se um usuário já autenticado tentar acessar a URL `/register`, ele deve ser redirecionado para o dashboard (US 002).
+* **RF 05:** Se a API retornar um erro de email duplicado, uma mensagem clara (ex: "Este email já está em uso") deve ser exibida na tela.
+* **RF 06:** Se o registro for bem-sucedido, o usuário deve ser redirecionado para a tela de Login (US 001).
 
 **Requisitos Não Funcionais (RNF):**
 * **RNF 01:** A página de registro deve ser responsiva (adaptar-se a dispositivos móveis).
@@ -159,7 +150,27 @@
 
 **Critérios de Aceite (AC):**
 * **AC 1:** Dado que estou na tela de login, ao clicar em "Registrar", sou redirecionado para a tela de cadastro.
-* **AC 2:** Dado que preencho todos os dados (nome, email *novo*, senhas *idênticas*) e clico em "Registrar", sou redirecionado para a tela de Login e vejo uma mensagem de sucesso.
-* **AC 3:** Dado que tento registrar com um email que *já existe*, uma mensagem de erro "Este email já está em uso" é exibida e permaneço na tela de registro.
-* **AC 4:** Dado que tento registrar com "Senha" e "Confirmar Senha" *diferentes*, uma mensagem de erro "As senhas não conferem" é exibida e permaneço na tela de registro.
-* **AC 5:** Dado que tento registrar sem preencher um campo obrigatório (ex: "Email"), uma mensagem de validação (ex: "Campo obrigatório") é exibida.
+* **AC 2:** Dado que preencho todos os dados (usuario, senha) e clico em "Registrar", sou redirecionado para a tela de Login.
+* **AC 3:** Dado que tento registrar com um usuario que *já existe*, uma mensagem de erro "Este usuario já está em uso" é exibida e permaneço na tela de registro.
+* **AC 4:** Dado que tento registrar sem preencher um campo obrigatório (ex: "senha"), uma mensagem de validação (ex: "Campo obrigatório") é exibida.
+
+---
+
+## US 006: Visualizar Detalhes do Artigo
+
+**Título:** Visualizar os detalhes de um artigo específico
+
+**Como um:** Usuário autenticado
+**Eu quero:** Clicar no botão "Ver Detalhes" de um artigo na lista do dashboard
+**Para que:** Eu possa ser redirecionado para uma tela com as informações completas daquele artigo.
+
+**Regras de Negócio (RN):**
+* **RN 01:** A tela de detalhes deve exibir as informações completas de um artigo específico (Título e Conteúdo).
+* **RN 02:** Esta tela deve ser acessada a partir da seleção de um artigo no dashboard (lista principal).
+* **RN 03:** O usuário deve ter uma forma clara de retornar da tela de detalhes para o dashboard.
+
+**Requisitos Funcionais (RF):**
+* **RF 01:** Na tela de listagem (US 002), cada card de artigo deve ter um botão "Ver Detalhes".
+* **RF 02:** Ao clicar no botão "Ver Detalhes", o usuário deve ser redirecionado para uma nova página.
+* **RF 03:** A nova página deve exibir o título "Detalhes do Artigo".
+* **RF 04:** A página deve exibir as informações do artigo selecionado, incluindo seu ID (`#1`), `Autor ID
