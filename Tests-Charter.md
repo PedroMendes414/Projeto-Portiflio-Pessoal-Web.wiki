@@ -3,7 +3,7 @@ _Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)_
 
 | Data e Hora de Início     | Nome do Testador | Módulo          |
 |----------------------------|------------------|-----------------|
-| 12 de janeiro de 2025 12:20 PM | Júlio de Lima     | Transferências  |
+| 02 de novembro de 2025 19:33 PM | Pedro Oliverio    | Geral  |
 
 ---
 
