@@ -49,4 +49,4 @@ O processo de testes segue a metodologia Ágil.
 O processo de testes não é estático e deve ser melhorado continuamente:
 
 1.  **Refatoração da Automação:** Os scripts de teste devem ser revisados e refatorados a para remover testes redundantes e otimizar a velocidade de execução.
-2.  **Revisão da Política:** 
+2.  **Revisão da Política** 
