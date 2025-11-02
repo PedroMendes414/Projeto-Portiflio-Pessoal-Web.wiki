@@ -1,4 +1,4 @@
-# Relatório de Sessão
+# Relatório de Sessão - baseada na Heuristica de Sabedoria em Testes com foco em Adotar a Abordagem Contrária
 _Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)_
 
 | Data e Hora de Início     | Nome do Testador | Módulo          |
@@ -33,3 +33,30 @@ _Para descobrir se o software lida bem com situações onde o usuário tenta aç
 ## Perguntas:
 
 ---
+
+# Relatório de Sessão - baseado na Heuristica de Testes de UI
+Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
+
+| Data e Hora do Início | Nome do Testador | Módulo |
+|:---|:---|:---|
+| 02 de novembro de 2025 | Pedro Oliverio | Geral |
+
+
+**Test Charter:** **Explorar a Funcionalidade de Transferência de Valores**  
+Com a Heurística de Teste de UI com foco  
+Para descobrir se o software lida bem com questões de usabilidade
+**Tamanho da Sessão:** 10 minutos
+
+## Notas*
+
+1.Quando realizo o cadastro de usuário, o sistema não retorna uma mensagem informando o sucesso, apenas redireciona para o login .
+2.Ao realizar a busca de um artigo, a tela não possui um botão para limpar os filtros.
+3.As telas de login e registrar se adequam bem a telas menores, porém a tela de artigos não fica com um layout amigável.
+4.Quando removo um artigo seria ideal ter uma mensagem indicando que a exclusão foi feita com sucesso
+
+## Defeitos
+* Deve possuir um feedback visual ao usuário ao se cadastrar na plataforma, indicando sucesso
+* Deve possuir uma mensagem após o login indicando que o login foi feito com sucesso
+
+## Perguntas
+
