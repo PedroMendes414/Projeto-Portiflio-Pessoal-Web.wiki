@@ -20,7 +20,6 @@ _Para descobrir se o software lida bem com situações onde o usuário tenta aç
 ---
 
 ## Notas:
-
 1. Na tela de cadastro, realizar uma ajuste para todo usuário que se cadastrar venha como 'normal' por default, pois qualquer um pode se cadastrar como admin.  
 2. Apesar deu não conseguir apagar um artigo cadastrado por outro usuário o botão fica visível, o ideal seria ele não aparecer quando não possuo permissão.  
 ---
@@ -57,6 +56,7 @@ Para descobrir se o software lida bem com questões de usabilidade
 ## Defeitos
 * Deve possuir um feedback visual ao usuário ao se cadastrar na plataforma, indicando sucesso
 * Deve possuir uma mensagem após o login indicando que o login foi feito com sucesso
+* Ao excluir um artigo, uma mensagem indicando a exclusão deveria ser exibida
 
 ## Perguntas
 
