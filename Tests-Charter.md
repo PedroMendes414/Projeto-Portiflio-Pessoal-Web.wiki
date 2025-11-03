@@ -46,6 +46,9 @@ Com a Heurística de Teste de UI com foco
 Para descobrir se o software lida bem com questões de usabilidade
 **Tamanho da Sessão:** 10 minutos
 
+
+***
+
 ### Tamanho da Sessão:
 20 minutos
 
