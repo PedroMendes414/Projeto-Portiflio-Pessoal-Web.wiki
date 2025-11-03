@@ -50,6 +50,8 @@ Casos: 2 Sucesso: 2 ✅ Falha: 0 ❌ Status: Aprovado
 Casos: 7 Sucesso: 6 ✅ Falha:1  ❌ Status: Pendente
 
 ***
+## US 006 (Visualizar artigo)
+
 1. Clicar no botão 'Ver Detalhes' de um artigo na lista ✅
 2. Na tela de detalhes, clicar no botão 'Voltar' ❌
 
