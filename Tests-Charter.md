@@ -46,6 +46,9 @@ Com a Heurística de Teste de UI com foco
 Para descobrir se o software lida bem com questões de usabilidade
 **Tamanho da Sessão:** 10 minutos
 
+### Tamanho da Sessão:
+20 minutos
+
 ## Notas*
 
 1.Quando realizo o cadastro de usuário, o sistema não retorna uma mensagem informando o sucesso, apenas redireciona para o login .
@@ -54,9 +57,9 @@ Para descobrir se o software lida bem com questões de usabilidade
 4.Quando removo um artigo seria ideal ter uma mensagem indicando que a exclusão foi feita com sucesso
 
 ## Defeitos
-* Deve possuir um feedback visual ao usuário ao se cadastrar na plataforma, indicando sucesso
-* Deve possuir uma mensagem após o login indicando que o login foi feito com sucesso
-* Ao excluir um artigo, uma mensagem indicando a exclusão deveria ser exibida
+1. Deve possuir um feedback visual ao usuário ao se cadastrar na plataforma, indicando sucesso
+2. Deve possuir uma mensagem após o login indicando que o login foi feito com sucesso
+3. Ao excluir um artigo, uma mensagem indicando a exclusão deveria ser exibida
 
 ## Perguntas
 
