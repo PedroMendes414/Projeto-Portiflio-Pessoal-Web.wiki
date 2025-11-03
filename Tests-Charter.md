@@ -53,7 +53,6 @@ Para descobrir se o software lida bem com questões de usabilidade
 20 minutos
 
 ## Notas*
-
 1.Quando realizo o cadastro de usuário, o sistema não retorna uma mensagem informando o sucesso, apenas redireciona para o login .
 2.Ao realizar a busca de um artigo, a tela não possui um botão para limpar os filtros.
 3.As telas de login e registrar se adequam bem a telas menores, porém a tela de artigos não fica com um layout amigável.
