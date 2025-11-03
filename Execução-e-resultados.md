@@ -35,7 +35,9 @@ Casos: 2 Sucesso: 2 ✅ Falha: 0 ❌ Status: Aprovado
 
 ### US 004.2 (Listagem de artigos)
 1. Acessar o dashboard (quando existem artigos cadastrados) ✅
-2. Acessar o dashboard (quando não há artigos cadastrados) ❌
+2. Acessar o dashboard (quando não há artigos cadastrados) ✅
+
+Casos: 2 Sucesso: 2 ✅ Falha: 0 ❌ o Status: Aprovado
 
 ***
 ## US 005 (Registro de Novo Usuário)
@@ -53,7 +55,7 @@ Casos: 7 Sucesso: 6 ✅ Falha:1  ❌ Status: Pendente
 ## US 006 (Visualizar artigo)
 
 1. Clicar no botão 'Ver Detalhes' de um artigo na lista ✅
-2. Na tela de detalhes, clicar no botão 'Voltar' ❌
+2. Na tela de detalhes, clicar no botão 'Voltar' ✅
 
-Casos: 2 Sucesso: 0 ✅ Falha: 0 ❌ Status: Aprovado
+Casos: 2 Sucesso: 2 ✅ Falha: 0 ❌ Status: Aprovado
 
