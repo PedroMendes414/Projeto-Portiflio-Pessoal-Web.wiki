@@ -52,11 +52,11 @@ Para descobrir se o software lida bem com questões de usabilidade
 ### Tamanho da Sessão:
 20 minutos
 
-## Notas*
-1.Quando realizo o cadastro de usuário, o sistema não retorna uma mensagem informando o sucesso, apenas redireciona para o login .
-2.Ao realizar a busca de um artigo, a tela não possui um botão para limpar os filtros.
-3.As telas de login e registrar se adequam bem a telas menores, porém a tela de artigos não fica com um layout amigável.
-4.Quando removo um artigo seria ideal ter uma mensagem indicando que a exclusão foi feita com sucesso
+## Notas:
+1. Quando realizo o cadastro de usuário, o sistema não retorna uma mensagem informando o sucesso, apenas redireciona para o login .
+2. Ao realizar a busca de um artigo, a tela não possui um botão para limpar os filtros.
+3. As telas de login e registrar se adequam bem a telas menores, porém a tela de artigos não fica com um layout amigável.
+4. Quando removo um artigo seria ideal ter uma mensagem indicando que a exclusão foi feita com sucesso
 
 ## Defeitos
 1. Deve possuir um feedback visual ao usuário ao se cadastrar na plataforma, indicando sucesso
