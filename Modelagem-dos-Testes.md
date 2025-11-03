@@ -25,7 +25,7 @@
 | 003.1 | Usuário 'Admin' clica em 'Remover' no seu próprio artigo | Artigo é removido com sucesso da lista | WEB |
 | 003.2 | Usuário 'Admin' clica em 'Remover' em artigo de outro usuário | Artigo é removido com sucesso da lista | WEB |
 | 003.3 | Usuário 'Normal' clica em 'Remover' no seu próprio artigo | Artigo é removido com sucesso da lista | WEB |
-| 003.4 | Usuário 'Normal' visualiza um artigo de outro usuário | O botão 'Remover' está desabilitado ou oculto | WEB |
+| 003.4 | Usuário 'Normal' clica em 'Remover' no seu próprio artigo | O botão 'Remover' está desabilitado ou oculto | WEB |
 
 ***
 
